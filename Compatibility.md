@@ -2,6 +2,4 @@ At the moment, this emoji font is only available in the `CBDT/CBLC`-format which
 Windows seems to support it too, but I did not manage to install it yet.  
 I _plan_ to add support for Microsoft's [`CPAL/COLR`](https://docs.microsoft.com/en-us/typography/opentype/spec/cpal) format, but I couldn't get it to work yet (I'm planning to use [Mozilla's open-source project](https://github.com/mozilla/twemoji-colr) to build it).  
 
-Another thing I'm currently working on is [_EmojiCompat_](https://developer.android.com/guide/topics/ui/look-and-feel/emoji-compat.html). It's an Android API enabling developers to include the latest emoji in their apps without having to update the whole system. It requires a modified version of the font which is very easy to generate in this case as this is just a fork of the original Noto-Emoji font which is usually used in EmojiCompat.  
-Anyhow it might be a bit tricky to use a font which is not provided by the Android Support Library.  
-Therefore I'm going to add a partly modified version of [`BundledEmojiCompatConfig`](https://developer.android.com/reference/android/support/text/emoji/bundled/BundledEmojiCompatConfig.html) which allows to simply specify the relative path of an emoji font asset to be included. **I am not sure if this is the best solution - I'm actually pretty sure it isn't, but at least it (kinda) works.**
+For information regarding EmojiCompat take a look [here](https://github.com/C1710/blobmoji/wiki/EmojiCompat-support).
