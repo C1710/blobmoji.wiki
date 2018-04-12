@@ -3,7 +3,8 @@ Because of this fact, the emojis modified from the original ones are mostly made
 Sadly that's not always easy as there are many different emoji vendors which makes it difficult to find a good consensus - take the [(water-)pistol emoji](https://emojipedia.org/pistol/) ([🔫](https://github.com/C1710/blobmoji/blob/master/svg/emoji_u1f52b.svg)) as an example.  
 While the official specification states that it should look like a regular pistol, some major vendors decided to exchange it for toy pistols (I actually like it as it promotes non-violence and is more kids-friendly).
 Therefore I decided to introduce a custom compatibility layer to address the fact that some emojis differ greatly between different platforms and vendors.
-(There's an article [on Emojipedia](https://blog.emojipedia.org/apple-and-the-gun-emoji/) about the pistol emoji)
+(There's an article [on Emojipedia](https://blog.emojipedia.org/apple-and-the-gun-emoji/) about the pistol emoji)  
+![water pistol](https://github.com/C1710/blobmoji/blob/master/svg/emoji_u1f52b_200d_2063.svg) ![regular pistol](https://github.com/C1710/blobmoji/blob/master/svg/emoji_u1f52b.svg)
 ### How it works
 With the introduction of ZWJ sequences, there are literally infinite options for custom emojis.  
 Based on this all compatibility styled emojis (e.g. the [water gun emoji](https://github.com/C1710/blobmoji/blob/master/svg/emoji_u1f52b_200d_2063.svg)) are made out of a simple ZWJ-sequence:  
