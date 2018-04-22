@@ -14,4 +14,5 @@ As I'm not very familiar with Git, I haven't added this as a Git-submodule yet b
 As for now I recommend pulling https://android.googlesource.com/platform/external/noto-fonts/ and https://android.googlesource.com/platform/external/unicode/.  
 Using this is relatively simple – just replace `noto-fonts/emoji/NotoColorEmoji.ttf` with the [`NotoColorEmoji.ttf`](https://github.com/C1710/blobmoji/blob/master/fonts/NotoColorEmoji.ttf)-file provided here.  
 Then you might add some entries to the files in `unicode/additions` to add some custom/new emojis (as the cat skintones for example).  
-You can build it by simply running the `createfonts.py`-script. If you get any difficulties with `flatbuffers`, you might need to install this first – on Fedora you have to run `sudo dnf install flatbuffers`.
+You can build it by simply running the `createfonts.py`-script. If you get any difficulties with `flatbuffers`, you might need to install this first – on Fedora you have to run `sudo dnf install flatbuffers`.  
+**Warning: If you use the latest version, it might be possible that flags are broken. I recommend using the version which is linked in the StackOverflow post**
