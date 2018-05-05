@@ -4,8 +4,9 @@ I just made an example app called [Blobmoji Preview](https://github.com/C1710/Bl
 
 ### What is EmojiCompat and how do I use it in my Android app?
 [_EmojiCompat_](https://developer.android.com/guide/topics/ui/look-and-feel/emoji-compat.html) is an Android API enabling developers to include the latest emoji in their apps without having to update the whole system. It requires a modified version of the font which is very easy to generate in this case as this is just a fork of the original Noto-Emoji font which is usually used in EmojiCompat.  
-Anyhow it might be a bit tricky to use a font which is not provided by the Android Support Library.  
-Therefore I'm going to add a partly modified version of [`BundledEmojiCompatConfig`](https://developer.android.com/reference/android/support/text/emoji/bundled/BundledEmojiCompatConfig.html) which allows to simply specify the relative path of an emoji font asset to be included. **I am not sure if this is the best solution - I'm actually pretty sure it isn't, but at least it (kinda) works.**
+I made a [library](https://github.com/C1710/blobmoji/blob/filemojicompat/emojicompat/FileMojiCompat/README.md) which allows you to use an emoji font other than the one provided by [`BundledEmojiCompatConfig`](https://developer.android.com/reference/android/support/text/emoji/bundled/BundledEmojiCompatConfig.html).  
+In order to use it with _Blobmoji_, you'll need to put the [`EmojiCompat` font](https://github.com/C1710/blobmoji/blob/master/emojicompat/NotoColorEmojiCompat.ttf) into the `assets` folder of your app.  
+Depending on the exact solution you use, you'll also need to rename this font file.
 
 ### How do you build the font?
 That was a question I had to ask on [StackOverflow](https://stackoverflow.com/questions/46493174/custom-font-for-emojicompat) first.  
