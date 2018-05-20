@@ -20,7 +20,10 @@ This method is not system-wide and you can only use it if you are either the dev
 ### Devices supporting rootless font changing
 I don't own such a device. I recommend Googling your device's name and `change emoji font` or something like this 🤷‍♀️.
 ## Linux
+### Ubuntu and others
 There is a really short [guide](https://victor.kropp.name/blog/emoji-on-linux/) on this, but please make sure you replace all the references of `Noto Color Emoji` by `Blobmoji`. Otherwise you might get the same issues as I mentioned in the Android section.
+### Arch, Manjaro, Antegros
+Install [noto-fonts-emoji-blob](https://aur.archlinux.org/packages/noto-fonts-emoji-blob) from Arch User Repository.
 ## Windows
 I _plan_ to add support for Microsoft's [`CPAL/COLR`](https://docs.microsoft.com/en-us/typography/opentype/spec/cpal) format, but I couldn't get it to work yet (I'm planning to use [Mozilla's open-source project](https://github.com/mozilla/twemoji-colr) to build it).  
 Windows 10 seems to support this type of color fonts too, but I did not manage to install it yet. 
