@@ -16,4 +16,11 @@ As for now I recommend pulling https://android.googlesource.com/platform/externa
 Using this is relatively simple – just replace `noto-fonts/emoji/NotoColorEmoji.ttf` with the [`NotoColorEmoji.ttf`](https://github.com/C1710/blobmoji/blob/master/fonts/NotoColorEmoji.ttf)-file provided here.  
 Then you might add some entries to the files in `unicode/additions` to add some custom/new emojis (as the cat skintones for example).  
 You can build it by simply running the `createfonts.py`-script. If you get any difficulties with `flatbuffers`, you might need to install this first – on Fedora you have to run `sudo dnf install flatbuffers`.  
-**Warning: If you use the latest version, it might be possible that flags are broken. I recommend using the version which is linked in the StackOverflow post**
+**Warning: If you use the latest version, it might be possible that flags are broken. I recommend using the version which is linked in the StackOverflow post**  
+#### Another warning: If you wish to target older devices (i.e. Android 6 and lower), you'll likely have to change two values in [third_party/color_emoji/emoji_builder.py](https://github.com/C1710/blobmoji/blob/master/third_party/color_emoji/emoji_builder.py) first.
+Simply look for the lines containing the following string (i.e. the lines 73 and 223):
+```python
+self.write (struct.pack (">L", 0x00030000)) # FIXED version
+```
+In order to make the font work on older devices, you'll need to exchange the `3` by a `2`.  
+This is a result of [this](https://github.com/googlei18n/noto-emoji/issues/19) change in the original repo, and there was an [issue](https://github.com/tuskyapp/Tusky/issues/703) when I built the [fonts](https://github.com/tuskyapp/tuskyapp.github.io/tree/master/hosted/emoji) for [Tusky](https://github.com/tuskyapp/Tusky).
