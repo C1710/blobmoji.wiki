@@ -9,3 +9,9 @@ On Ubuntu you can install it with `sudo apt install libcairo2-dev`
 4. You'll need [`fonttools`](https://github.com/fonttools/fonttools) and [`nototools`](https://github.com/googlei18n/nototools). At least on Ubuntu installing `fonttools` with `apt` **didn't** work for me. I recommend installing it with `pip`.
 5. When everything is ready, try running `make -j` (inside the root folder of this repository). Note that this has little to no output
 6. Once the build process is finished (it might take some minutes to build the font), there should be a file called `NotoColorEmoji.ttf`. This is the font you just created 😁 
+
+If you need to render new svg-files, here's a short one-liner if you use Bash and `cairosvg` (inside the root directory):  
+```bash
+for s in svg/*.svg; do if [ ! -f png/128/${s:4:-3}png ]; then cairosvg -o png/128/${s:4:-3} $s; fi; done
+```
+_(to be honest, I mostly wrote it down here for myself...)_
