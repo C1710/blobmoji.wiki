@@ -12,6 +12,6 @@ On Ubuntu you can install it with `sudo apt install libcairo2-dev`
 
 If you need to render new svg-files, here's a short one-liner if you use Bash and `cairosvg` (inside the root directory):  
 ```bash
-for s in svg/*.svg; do if [ ! -f png/128/${s:4:-3}png ]; then cairosvg -o png/128/${s:4:-3} $s; fi; done
+for s in svg/*.svg; do if [ ! -f png/128/${s:4:-3}png ]; then cairosvg -o png/128/${s:4:-3}png $s; fi; done
 ```
 _(to be honest, I mostly wrote it down here for myself...)_
