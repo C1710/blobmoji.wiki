@@ -14,5 +14,9 @@ If you need to render new svg-files, here's a short one-liner if you use Bash an
 ```bash
 for s in svg/*.svg; do if [ ! -f png/128/${s:4:-3}png ]; then cairosvg -o png/128/${s:4:-3}png $s; fi; done
 ```  
-**2019 update: At least if you use Ubuntu, you might want to switch to `cairosvg-py3`. There might be some issues with `Module not found` or `no main()` - Uninstall it using `pip3 uninstall cairosvg` and then reinstall it using `apt`: `sudo apt install python3-cairosvg` (if you already had it installed you might use the `--reinstall` flag)**  
+**2019 update: At least if you use Ubuntu, you might want to switch to `cairosvg-py3`:** 
+```bash
+for s in svg/*.svg; do if [ ! -f png/128/${s:4:-3}png ]; then cairosvg-py3 -o png/128/${s:4:-3}png $s; fi; done
+```  
+**There might be some issues with `Module not found` or `no main()` - Uninstall it using `pip3 uninstall cairosvg` and then reinstall it using `apt`: `sudo apt install python3-cairosvg` (if you already had it installed you might use the `--reinstall` flag)**  
 _(to be honest, I mostly wrote it down here for myself...)_
