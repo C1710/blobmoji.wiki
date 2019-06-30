@@ -7,7 +7,7 @@ The module is available in the Download section of the Magisk Manager.
 _Thanks to [`@Madis0`](https://github.com/Madis0) for this suggestion! 😄_  
 _(Please note that this is some third party stuff. I don't have experiences with neither Magisk nor this module)_
 ### Manual
-If you don't use Magisk (like myself) or if you only hava a Custom Recovery like TWRP which lets you alter files in the `/system` directories, you can exchange the font manually.
+If you don't use Magisk (like myself) or if you only have a a Custom Recovery like TWRP which lets you alter files in the `/system` directories, you can exchange the font manually.
 #### First of all: This is not a really safe method as many things can break. It might be possible that your device crashes if you try to look at an emoji before rebooting. Moving from outside the Android OS is preferred
 0. Download [`NotoColorEmoji.ttf`](https://github.com/C1710/blobmoji/blob/master/fonts/NotoColorEmoji.ttf) somewhere on your device where you can access it later
 1. Mount `/system` as read-write (aka make sure you can copy files to it)
