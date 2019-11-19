@@ -1,6 +1,6 @@
 First of all, in most cases you don't _need_ to build the font from scratch. There is always a `ttf`-file ready at [`fonts`](https://github.com/C1710/blobmoji/tree/master/fonts). But if you think you need to build the font, here is a quick instruction (_I know that the original repository includes some instructions but I had a little trouble with them myself_):
 
-1. At the moment Python 2.7 is required
+1. ~At the moment Python 2.7 is required~ Python 3 is now supported
 2. As the image files provided need to be compressed, either [`zopflipng`](https://github.com/google/zopfli) or [`optipng`](optipng.sourceforge.net) is required.<br>
 On Fedora both `zopflipng` and `optipng` is available. You can install it with `sudo dnf install zopflipng` (or `optipng`).<br>
 On Ubuntu only `optipng` seems to be working (at least I didn't find `zopflipng` when using Ubuntu 16.04 running in Windows 10). You can install it with `sudo apt install optipng`.
