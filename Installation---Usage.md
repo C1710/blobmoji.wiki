@@ -1,11 +1,11 @@
 ### Disclaimer: I take **no** liability for the correctness of these instructions. It might be possible that you break things, so please make sure, everything is backed up correctly.
 ## Android
-As of now (Android P), changing a system font requires either root, a custom recovery or a device with support for custom fonts (like Samsung devices for example, although I'm not too sure about _emoji_ fonts).  
-### Magisk
-If you got a rooted device, the easiest method would be to use [Magisk](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445) by installing [this](https://github.com/Magisk-Modules-Repo/magisk-blobmoji).
+As of now (Android Q), changing a system font requires either root, a custom recovery or a device with support for custom fonts (like Samsung devices for example, although I'm not too sure about _emoji_ fonts).  
+### ~~Magisk~~ ([deprecated, the mentioned alternative is also not available anymore](https://github.com/C1710/blobmoji/pull/25#issuecomment-747126534))
+~~If you got a rooted device, the easiest method would be to use [Magisk](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445) by installing [this](https://github.com/Magisk-Modules-Repo/magisk-blobmoji).
 The module is available in the Download section of the Magisk Manager.  
 _Thanks to [`@Madis0`](https://github.com/Madis0) for this suggestion! 😄_  
-_(Please note that this is some third party stuff. I don't have experiences with neither Magisk nor this module)_
+_(Please note that this is some third party stuff. I don't have experiences with neither Magisk nor this module)_~~
 ### Manual
 If you don't use Magisk (like myself) or if you only have a a Custom Recovery like TWRP which lets you alter files in the `/system` directories, you can exchange the font manually.
 #### First of all: This is not a really safe method as many things can break. It might be possible that your device crashes if you try to look at an emoji before rebooting. Moving from outside the Android OS is preferred
