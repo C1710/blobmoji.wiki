@@ -29,9 +29,3 @@ The current default value for this is `n`, but it might be better changing this 
 `emoji.py`, `modifier.py`, `gradient.py` contain classes used by `generate_skincolor.py`, `blobify.py` and `remove_gradient.py`.  
 I used `blobify.py` (which includes everything `remove_gradient.py` does as far as I remember) to batch convert the fallback Non-Blob-emojis to make them at least a little bit consistent with the Blob-styled emojis.  
 It removes the gradients (or simply replaces them by one color gradients) and exchanges their color by the typical Blob color (that's what the `blob`-directory is for). Unfortunately this doesn't work very well and I'm currently not planning to use this in the future, so there's no further explanation on this. Additionally they work in a very similar way to the `generate_skincolor.py`-script.
-### Why are all comments in German? Don't you know that comments always have to be in English?!
-Yeah, that's my mistake. Originally I didn't plan on publishing this fork and especially not the weird scripts I made that are probably completely redundant.  
-I even made one script to convert the SVG files to PNG using Inkscape, but I haven't uploaded it (yet?) because I think it's really bad code and because I'm still wondering if there is no solution for this built right into the already available scripts.  
-So when I made these scripts, I didn't plan to publish them and therefore I wrote German comments as I'm more fluent in German than I'm in English (you probably noticed that my English is.... well, not very good).
-
-## NOTICE: As of now (Mar 2018), these tools are __not__ included in the main branch as I haven't managed to do some cleanup and translation yet. You'll need to switch to the [`skincolor`-branch](https://github.com/C1710/blobmoji/tree/skincolor) to get them.
