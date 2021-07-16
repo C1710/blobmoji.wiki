@@ -1,6 +1,6 @@
 # Apps
 - [Unigram](https://github.com/UnigramDev/Unigram) (Windows 10) supports these Blobs fully (you can even replace the font in `%LocalAppdata%\Packages\<something_with_Unigram>\LocalState\emoji`)
-- [Telegram X](https://play.google.com/store/apps/details?id=org.thunderdog.challegram) (Android) uses these Blobs for Emoji 11.0-12.0, for Emoji <11.0 it uses the original Blobs, for Emoji 12.1-13.? Noto emoji
+- [Telegram X](https://play.google.com/store/apps/details?id=org.thunderdog.challegram) (Android) uses these Blobs for Emoji 5.0-12.0, for Emoji <5.0 it uses the original Blobs, for Emoji 12.1-13.? Noto emoji
 - [Tusky](https://github.com/tuskyapp/Tusky) (Android) uses these Blobs in the EmojiCompat configuration
 - _If you know/develop another app where you can use this emoji set, please let me know, e.g. in the discussions_
 
