@@ -20,7 +20,7 @@ _(2021-07-16: Updated to refer to the fork by @DavidBerdik)_
 ### Manual
 If you don't use Magisk (like myself) or if you only have a a Custom Recovery like TWRP which lets you alter files in the `/system` directories, you can exchange the font manually.
 #### First of all: This is not a really safe method as many things can break. It might be possible that your device crashes if you try to look at an emoji before rebooting. Moving from outside the Android OS is preferred
-0. Download [`NotoColorEmoji.ttf`](https://github.com/C1710/blobmoji/blob/master/fonts/NotoColorEmoji.ttf) somewhere on your device where you can access it later
+0. Download [`Blobmoji.ttf`](https://github.com/C1710/blobmoji/releases/download/v15.0/Blobmoji.ttf) somewhere on your device where you can access it later
 1. Mount `/system` as read-write (aka make sure you can copy files to it)
 2. Copy the font into the `/system/fonts` directory. But please be aware that this overwrites the orginal file
 3. Reboot your device.
@@ -32,7 +32,7 @@ This method is not system-wide and you can only use it if you are either the dev
 ~~I don't own such a device. I recommend Googling your device's name and `change emoji font` or something like this 🤷‍♀️.~~  
 Well, I do have a Xiaomi phone now, which has theming support, but I _think_ without a special license which would involve uploading my ID, etc. you can't create/use your own themes. So if someone has such an account and can try creating one based on this font (if that's even possible), feel free to create a discussion or something!
 ## Linux
-1. [Download the font](https://github.com/C1710/blobmoji/raw/master/fonts/NotoColorEmoji.ttf) (Arch users: [noto-fonts-emoji-blob](https://aur.archlinux.org/packages/noto-fonts-emoji-blob))
+1. [Download the font](https://github.com/C1710/blobmoji/releases/download/v15.0/Blobmoji.ttf) (Arch users: [noto-fonts-emoji-blob](https://aur.archlinux.org/packages/noto-fonts-emoji-blob))
 2. [Follow a short installation guide](https://victor.kropp.name/blog/emoji-on-linux/).
 3. Replace all the references of `Noto Color Emoji` by `Blobmoji`.
 4. Restart any emoji-using apps and enjoy!
